@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="40" viewBox="0 0 140 40" role="img" aria-label="Claude Code">
+  <title>Claude Code</title>
+  <rect x="1" y="2" width="138" height="36" rx="9" fill="#151d2c" stroke="#303e55"/>
+  <svg x="10" y="8" width="24" height="24" viewBox="0 0 24 24">
+    <path clip-rule="evenodd" d="M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z" fill="#f49775" fill-rule="evenodd"></path>
+  </svg>
+  <text x="40" y="25" fill="#eef4ff" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="14">Claude Code</text>
+</svg>

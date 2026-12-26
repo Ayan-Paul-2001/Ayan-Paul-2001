@@ -48,9 +48,8 @@
 ## Contribution Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayan-paul-2001/ayan-paul-2001/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayan-paul-2001/ayan-paul-2001/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ayan-paul-2001/ayan-paul-2001/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ayan-Paul-2001/Ayan-Paul-2001/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="A snake follows Ayan Paul’s GitHub contribution calendar for the past year" src="https://raw.githubusercontent.com/Ayan-Paul-2001/Ayan-Paul-2001/output/github-contribution-grid-snake.svg">
 </picture>
 
 ---
@@ -60,36 +59,40 @@
 <div align="center">
 
 ### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Shell Script](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-### AI/ML & Data Science
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&link=https%3A%2F%2Fpandas.pydata.org%2F)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![TypeScript](./profile/stack/typescript.svg)
+![JavaScript](./profile/stack/javascript.svg)
+![Python](./profile/stack/python.svg)
+![Java](./profile/stack/java.svg)
+![C](./profile/stack/c.svg)
+![C++](./profile/stack/cplusplus.svg)
+
+### Frameworks & Web
+
+![React](./profile/stack/react.svg)
+![Next.js](./profile/stack/nextjs.svg)
+![NestJS](./profile/stack/nestjs.svg)
+![Node.js](./profile/stack/nodejs.svg)
 
 ### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=google-colab&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![MySQL](./profile/stack/mysql.svg)
+![MongoDB](./profile/stack/mongodb.svg)
+![Supabase](./profile/stack/supabase.svg)
+
+### DevOps & Cloud
+
+![Google Cloud Platform (GCP)](./profile/stack/googlecloud.svg)
+![Compute Engine](./profile/stack/compute-engine.svg)
+![Cloud SQL](./profile/stack/cloud-sql.svg)
+![Cloud Storage](./profile/stack/cloud-storage.svg)
+
+### AI Development Tools
+
+![Claude Code](./profile/stack/claudecode.svg)
+![Antigravity](./profile/stack/antigravity.svg)
+![OpenAI Codex](./profile/stack/codex.svg)
+![Cursor](./profile/stack/cursor.svg)
 
 </div>
 

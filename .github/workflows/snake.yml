@@ -20,17 +20,21 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Snake
-        uses: Platane/snk/svg-only@v3
+      - uses: actions/checkout@v6
         with:
-          github_user_name: ayan-paul-2001
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          persist-credentials: false
 
-      - name: Push to GitHub
+      # The renderer reads the SVG layout and keyframes from this snk version.
+      - name: Calculate the contribution route
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: route.svg
+
+      - name: Render light and dark animations
+        run: node .github/scripts/render-snake.mjs route.svg dist
+
+      - name: Publish SVGs
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
